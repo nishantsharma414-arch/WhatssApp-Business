@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WhatsApp Business – Look Professional in 5 Minutes</title>
+<style>
+ body { font-family: Arial, sans-serif; margin: 0; background: #f9f9f9; }
+ .section { padding: 24px; }
+ .hero { background: #ffffff; text-align: center; padding: 32px 20px; }
+ .hero h1 { font-size: 24px; margin-bottom: 12px; }
+ .hero p { color: #555; margin-bottom: 20px; }
+ .btn { display: inline-block; background: #25d366; color: #fff; padding: 14px 22px; border-radius: 6px; text-decoration: none; font-weight: bold; }
+ .secondary-btn { color: #25d366; text-decoration: underline; font-weight: bold; }
+ .card { background: #fff; padding: 18px; margin: 12px 0; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+ h2 { font-size: 20px; margin-bottom: 12px; }
+ ul { padding-left: 18px; }
+ .faq-item { margin-bottom: 16px; }
+ footer { background: #eee; padding: 20px; text-align: center; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <h1>Look Professional on WhatsApp in 5 Minutes</h1>
+  <p>Set up a free WhatsApp Business profile and automate your replies instantly.</p>
+  <a href="#cta" class="btn">Get WhatsApp Business Free</a>
+</section>
+
+<!-- PROBLEM / VALUE PROP -->
+<section class="section">
+  <h2>Your Business Is Losing Customers Because Of:</h2>
+  <div class="card"><ul>
+    <li>Missed messages</li>
+    <li>Late replies during busy hours</li>
+    <li>No automated greetings</li>
+    <li>Personal & business chats mixed together</li>
+  </ul></div>
+  <p><strong>WhatsApp Business helps you look professional, respond faster, and never lose a customer again.</strong></p>
+</section>
+
+<!-- KEY BENEFITS -->
+<section class="section">
+  <h2>Why Every Small Business Owner Uses WhatsApp Business</h2>
+  <div class="card"><ul>
+    <li>Create a business profile – address, hours, catalog</li>
+    <li>Auto-replies for greetings, FAQs, and quick responses</li>
+    <li>Organise chats with labels (New Order, Payment Pending, etc.)</li>
+    <li>Separate business and personal chats cleanly</li>
+  </ul></div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="section">
+  <h2>Trusted by Business Owners Like You</h2>
+  <div class="card">
+    <p>“I used to miss customer messages during rush hours. Now auto-replies handle everything. My salon bookings increased instantly.”</p>
+    <small>– Pooja, Salon Owner</small>
+  </div>
+  <div class="card">
+    <p>“WhatsApp Business helped me handle orders easily. Labels are a lifesaver for home bakers like me.”</p>
+    <small>– Ayesha, Home Baker</small>
+  </div>
+</section>
+
+<!-- PRIMARY CTA -->
+<section class="section" id="cta" style="text-align:center;">
+  <a href="#" class="btn">Get WhatsApp Business Free</a><br><br>
+  <a href="#faq" class="secondary-btn">See How It Works</a>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="section" id="faq">
+  <h2>Frequently Asked Questions</h2>
+  <div class="faq-item">
+    <strong>Is WhatsApp Business free?</strong>
+    <p>Yes, the app is 100% free to download and use.</p>
+  </div>
+  <div class="faq-item">
+    <strong>Do I need a separate number?</strong>
+    <p>No, you can use your existing number or a new one.</p>
+  </div>
+  <div class="faq-item">
+    <strong>Can I automate my replies?</strong>
+    <p>Yes, you can set up welcome messages, quick replies, and away messages.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 WhatsApp Business – Unofficial Demo Landing Page</p>
+</footer>
+
+</body>
+</html>
